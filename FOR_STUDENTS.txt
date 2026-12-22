@@ -1,0 +1,6 @@
+How to use (no installation needed):
+1. Unzip StudentAssistance.zip (right-click -> Extract All). Do NOT run it from inside the zip.
+2. Open the folder and double-click StudentAssistance.exe
+3. If Windows shows "Windows protected your PC": click "More info", then "Run anyway".
+4. Register with your Student ID, department and intake, then log in.
+Keep the ".env" file in the same folder as the .exe. Do not delete it.

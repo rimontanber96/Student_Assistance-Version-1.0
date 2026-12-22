@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+*.pyc
+
+build/
+dist/
+installer_output/
+StudentAssistance/
+*.zip
